@@ -2,3 +2,9 @@ __pycache__/
 *.pyc
 .env
 .venv
+
+# Local databases, generated vector indexes, and source documents
+chat.db
+*.db
+faiss_index/
+knowledge/*.pdf
