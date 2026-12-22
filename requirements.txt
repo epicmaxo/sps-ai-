@@ -13,3 +13,4 @@ faiss-cpu
 pypdf
 tiktoken
 tqdm
+langchain-text-splitters
