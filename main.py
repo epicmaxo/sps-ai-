@@ -8,6 +8,9 @@ from pydantic import BaseModel
 import os
 import openai
 from datetime import datetime
+from dotenv import load_dotenv
+
+load_dotenv()
 
 # Initialize App
 app = FastAPI(title="SPS AI Minimal")
